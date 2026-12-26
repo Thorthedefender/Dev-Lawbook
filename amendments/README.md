@@ -1,0 +1,8 @@
+# Amendments and active directives
+
+The [v1.2 Articles](../README.md) remain the baseline. Recorded owner-approved additions are applied alongside the historical text. This index does not independently authorize new project work, releases or changes to owner approval rules.
+
+- [AMEND-2026-12-25-001 — Independent continuation around blockers](2026-12-25-blocker-continuity.md)
+- [Current project workflow rules — recorded owner directions](project-workflow-rules.md)
+
+Proposals, clarifications, replacements, and retirements follow [Article XIV](../articles/14-amendment-and-ratification-law.md) and the [motion template](../governance/forms.md).
