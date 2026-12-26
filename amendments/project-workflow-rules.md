@@ -2,6 +2,10 @@
 
 Owner directions recorded as of December 25, 2026. These supplement the baseline within their stated scope, rather than rewriting historical workflows.
 
+## Priority 0 — lawbook maintenance
+
+- [AMEND-2026-12-25-002](2026-12-25-priority-zero-maintenance.md): lawbook upkeep accompanies every project and every development batch. Capture material evidence and submit amendments for owner ratification. Existing project priorities and approvals remain intact.
+
 ## Cross-project controls
 
 - Obtain explicit owner approval before running, rerunning, dispatching, or knowingly triggering GitHub Actions. Prefer local validation where practical.
