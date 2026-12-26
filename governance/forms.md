@@ -56,3 +56,18 @@ Associated amendment or edit revision: [identifier and revision]
 Example: `approved: LFC-Dot (addition) on 2026-12-25T22:28:59-06:00`.
 
 See [AMEND-2026-12-25-003](../amendments/2026-12-25-signed-approval-method.md). The record is evidence of real approval, not a substitute for it.
+
+## Bundled proposal review — Article XIV, §14.8
+
+```text
+BUNDLE: [identifier / title]
+Item 1: [identifier, change type, exact proposal, reason and evidence]
+Item 2: [identifier, change type, exact proposal, reason and evidence]
+[Additional clearly identified items]
+Owner finding: [approved all, specifically approved items, rejected or deferred items]
+Ratifying authority: ThorTheDefender
+Approval time and time zone: [timestamp]
+Individual signed records for accepted items: approved: [operator] (addition/edit) on [timestamp]
+```
+
+See [AMEND-2026-12-25-004](../amendments/2026-12-25-continued-work-bundled-review.md); independent eligible work may continue during review. Record each item’s actual disposition, never assume pending text is governing.

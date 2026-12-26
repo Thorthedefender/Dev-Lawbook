@@ -6,6 +6,8 @@ Owner directions recorded as of December 25, 2026. These supplement the baseline
 
 - [AMEND-2026-12-25-002](2026-12-25-priority-zero-maintenance.md): lawbook upkeep accompanies every project and every development batch. Capture material evidence and submit amendments for owner ratification. Existing project priorities and approvals remain intact.
 
+- [AMEND-2026-12-25-004](2026-12-25-continued-work-bundled-review.md): keep independent development moving while proposals are pending; related lawbook additions/edits may receive one clearly identified review and approval, with each item recorded separately.
+
 ## Cross-project controls
 
 - Obtain explicit owner approval before running, rerunning, dispatching, or knowingly triggering GitHub Actions. Prefer local validation where practical.

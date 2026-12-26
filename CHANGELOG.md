@@ -11,5 +11,8 @@
 | 2026-12-25 | [Priority Zero lawbook maintenance (Article XI, §11.6)](amendments/2026-12-25-priority-zero-maintenance.md) | Approved by ThorTheDefender: LFC-Dot (addition) on 2026-12-25T22:26:01-06:00 |
 | 2026-12-25 | [Signed approval method (Article XIV, §14.7)](amendments/2026-12-25-signed-approval-method.md) | approved: LFC-Dot (addition) on 2026-12-25T22:28:59-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-25 | [CASE-MSC-001 — Current Scope Before Display](cases/msc.md) | approved: LFC-Dot (addition) on 2026-12-25T22:39:48-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-25 | [Article XI §11.7 — Continue while proposed items are pending](amendments/2026-12-25-continued-work-bundled-review.md) | approved: LFC-Dot (addition) on 2026-12-25T22:48:07-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-25 | [Article XIV §14.8 — Bundle lawbook proposals](amendments/2026-12-25-continued-work-bundled-review.md) | approved: LFC-Dot (addition) on 2026-12-25T22:48:07-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-25 | [CASE-MSC-002 — Exact Values Before Financial Display](cases/msc.md#case-msc-002--exact-values-before-financial-display) | approved: LFC-Dot (addition) on 2026-12-25T22:48:07-06:00; ratifying authority: ThorTheDefender |
 
 The original document remains the archival source. Historical operational details are summarized in this public edition; no earlier acceptance is silently broadened.

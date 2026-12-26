@@ -19,3 +19,23 @@ approved: LFC-Dot (addition) on 2026-12-25T22:39:48-06:00
 **Evidence:** synthetic local checks only, not actual browser, service, or production acceptance.
 
 See [Article V](../articles/05-data-law.md), [Article VII](../articles/07-testing-and-verification-law.md) and [CASE-RMM-005](rmm.md). Detailed verification evidence is retained in the corresponding authorized project record.
+
+## CASE-MSC-002 — Exact Values Before Financial Display
+
+**Status:** Accepted precedent (addition) in the same approval bundle; not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-25T22:48:07-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-002, accepted with AMEND-2026-12-25-004; baseline `43a5b0e8ee153072c44ef2d530ec91bd12678dd4`. Git history identifies the accepted addition.
+
+**Facts:** A financial view coerced malformed, missing, or imprecise numeric data into displayed minor-unit amounts, including apparent zero and misleading sign styling. Four isolated tests reproduced defects; all five passed after the repair.
+
+**Holding:** Display monetary observations only when the amount is exactly representable and its currency is valid; otherwise identify the value as unavailable. A real zero is distinct from unknown. Preserve the underlying records.
+
+**Rule reinforced:** Article V §5.1 and Article VII §§7.3–7.4.
+
+**Evidence:** synthetic display fixtures, not actual financial records or live acceptance.
+
+See [Article V](../articles/05-data-law.md), [Article VII](../articles/07-testing-and-verification-law.md), and [AMEND-2026-12-25-004](../amendments/2026-12-25-continued-work-bundled-review.md). Detailed evidence remains in the authorized project record.
