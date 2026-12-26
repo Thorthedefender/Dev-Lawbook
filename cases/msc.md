@@ -20,6 +20,18 @@ approved: LFC-Dot (addition) on 2026-12-25T22:39:48-06:00
 
 See [Article V](../articles/05-data-law.md), [Article VII](../articles/07-testing-and-verification-law.md) and [CASE-RMM-005](rmm.md). Detailed verification evidence is retained in the corresponding authorized project record.
 
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+**Status:** Accepted evidence edit; original holding retained.
+
+approved: LFC-Dot (edit) on 2026-12-26T08:16:16-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-001 follow-up evidence; baseline `9ca369826e30fd9c0cb099beaf97bb2ede5461b7`. Git history identifies the accepted edit.
+
+The same selected-scope freshness defect was independently reproduced in two additional filtered read views handling financial and medical records. Nine of eleven synthetic checks failed before correction; all eleven passed after, and the combined calendar, minor-unit and scope-view checks passed 22/22. Existing request destinations, action handlers, permissions and durable records remained unchanged. These fixtures used synthetic records and stub presentation responses only, not actual financial or medical information, live integration or production acceptance. Applying the existing precedent across independently confirmed affected views is preferable to duplicating new governing rules.
+
 ## CASE-MSC-002 — Exact Values Before Financial Display
 
 **Status:** Accepted precedent (addition) in the same approval bundle; not a new governing rule.
