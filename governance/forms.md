@@ -42,3 +42,17 @@ Dependent items held:
 Next independent eligible item:
 Review / resolution:
 ```
+
+## Signed approval record — Article XIV, §14.7
+
+Use this record only after actual owner ratification. Choose the actual change type, and record the time zone.
+
+```text
+approved: [operator] (addition/edit) on [timestamp]
+Ratifying authority: ThorTheDefender
+Associated amendment or edit revision: [identifier and revision]
+```
+
+Example: `approved: LFC-Dot (addition) on 2026-12-25T22:28:59-06:00`.
+
+See [AMEND-2026-12-25-003](../amendments/2026-12-25-signed-approval-method.md). The record is evidence of real approval, not a substitute for it.

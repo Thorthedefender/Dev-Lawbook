@@ -12,6 +12,7 @@ Owner directions recorded as of December 25, 2026. These supplement the baseline
 - Preserve evidence and rollback paths; separate implementation, validation, acceptance, release, and deployment.
 - Obtain separate authorization for production deployment, destructive actions, financial commitments, and live payments.
 - Do not claim a commit, test, release, or deployment that has not been verified. Distinguish local results from remote evidence and actual device acceptance.
+- Record actual owner approval for lawbook additions/edits using the [signed approval method](2026-12-25-signed-approval-method.md).
 - The blocker-continuation rule is in [AMEND-2026-12-25-001](2026-12-25-blocker-continuity.md).
 
 ## Project-specific directions

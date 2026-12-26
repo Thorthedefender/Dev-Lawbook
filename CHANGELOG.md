@@ -9,5 +9,6 @@
 | Repository edition, 2026-12-25 | Organize v1.2 into Markdown; retain clause numbering and distinguish historical standing from current directives | Owner-requested import |
 | 2026-12-25 | Document blockers, leave pending, continue independent work; preserve approvals and dependencies | Explicitly approved by Thor; see amendment |
 | 2026-12-25 | [Priority Zero lawbook maintenance (Article XI, §11.6)](amendments/2026-12-25-priority-zero-maintenance.md) | Approved by ThorTheDefender: LFC-Dot (addition) on 2026-12-25T22:26:01-06:00 |
+| 2026-12-25 | [Signed approval method (Article XIV, §14.7)](amendments/2026-12-25-signed-approval-method.md) | approved: LFC-Dot (addition) on 2026-12-25T22:28:59-06:00; ratifying authority: ThorTheDefender |
 
 The original document remains the archival source. Historical operational details are summarized in this public edition; no earlier acceptance is silently broadened.

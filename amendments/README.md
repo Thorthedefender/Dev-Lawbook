@@ -2,6 +2,7 @@
 
 The [v1.2 Articles](../README.md) remain the baseline. Recorded owner-approved additions are applied alongside the historical text. This index does not independently authorize new project work, releases or changes to owner approval rules.
 
+- [AMEND-2026-12-25-003 — Signed approval method](2026-12-25-signed-approval-method.md)
 - [AMEND-2026-12-25-002 — Priority Zero lawbook maintenance](2026-12-25-priority-zero-maintenance.md)
 - [AMEND-2026-12-25-001 — Independent continuation around blockers](2026-12-25-blocker-continuity.md)
 - [Current project workflow rules — recorded owner directions](project-workflow-rules.md)
