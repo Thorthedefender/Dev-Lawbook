@@ -24,5 +24,7 @@
 | 2026-12-27 | [MSC workflow record — conditional PR51 CI threshold](amendments/project-workflow-rules.md#project-specific-directions) | approved: LFC-Dot (edit) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-27 | [CASE-MSC-007 — Static Diagnostic Errors, Not Raw Arguments](cases/msc.md#case-msc-007--static-diagnostic-errors-not-raw-arguments) | approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-27 | [CASE-MSC-008 — Read-Only Inspection Must Not Recreate State](cases/msc.md#case-msc-008--read-only-inspection-must-not-recreate-state) | approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [CASE-MSC-009 — Validate the Requested Postcondition Before Commit](cases/msc.md#case-msc-009--validate-the-requested-postcondition-before-commit) | approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [CASE-MSC-010 — A Reviewed Pin Is Not Structural Evidence](cases/msc.md#case-msc-010--a-reviewed-pin-is-not-structural-evidence) | approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00; ratifying authority: ThorTheDefender |
 
 The original document remains the archival source. Historical operational details are summarized in this public edition; no earlier acceptance is silently broadened.

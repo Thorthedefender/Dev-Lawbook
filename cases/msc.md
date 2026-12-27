@@ -161,3 +161,39 @@ approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00
 **Rule reinforced:** Article V §§5.3, 5.6 and Article VII.
 
 Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-009 — Validate the Requested Postcondition Before Commit
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-009; baseline `0112f6a71851d088b3e5d99dc384ec121c2f1fe6`. Git history identifies the accepted addition.
+
+**Facts:** Disposable persistence fixtures demonstrated that a held operation could leave a mismatching committed record and receipt or an untyped missing-record error. Five of six new methods failed before repair; 34 selected checks passed afterward. Earlier successful units were preserved. Wider cross-store and live acceptance remain pending.
+
+**Holding:** An operation that reports rejection or a hold must not silently commit a mismatching requested postcondition. Verify the exact expected result and corresponding receipt within an atomic write before commit, with a typed hold and rollback on failure. Preserve earlier independently committed units. For non-atomic effects, accurately record the partial result rather than claim full rollback. Test actual disposable persistence failures and reopen contradicted closures until revalidated.
+
+**Rule reinforced:** Articles V and VII.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-010 — A Reviewed Pin Is Not Structural Evidence
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-010; baseline `0112f6a71851d088b3e5d99dc384ec121c2f1fe6`. Git history identifies the accepted addition.
+
+**Facts:** An executable evidence index accepted missing, duplicate, extra or incorrectly classified closure rows when a reviewed document pin changed. Six new methods failed before repair; 127 local checks passed afterward. All original IDs have explicit dispositions; underlying historical attribution and formal acceptance remain pending.
+
+**Holding:** A reviewed pin establishes exact bytes, not semantic correspondence or truth. Reconcile each claimed closure to its unique structured authoritative row; require the correct acceptance level and remaining gate. Hold mismatched counts or categories even when a document has been repinned. Distinguish local engineering, pending validation and formal acceptance.
+
+**Rule reinforced:** Articles VII and XI; CASE-MSC-005.
+
+Detailed evidence remains in the authorized project record.
