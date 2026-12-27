@@ -26,5 +26,8 @@
 | 2026-12-27 | [CASE-MSC-008 — Read-Only Inspection Must Not Recreate State](cases/msc.md#case-msc-008--read-only-inspection-must-not-recreate-state) | approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-27 | [CASE-MSC-009 — Validate the Requested Postcondition Before Commit](cases/msc.md#case-msc-009--validate-the-requested-postcondition-before-commit) | approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-27 | [CASE-MSC-010 — A Reviewed Pin Is Not Structural Evidence](cases/msc.md#case-msc-010--a-reviewed-pin-is-not-structural-evidence) | approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [AMEND-2026-12-27-001 — Completion-first transaction discipline](amendments/2026-12-27-completion-first-transaction-discipline.md) | approved: LFC-Dot (addition) on 2026-12-27T11:40:34-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [MSC workflow record — completion-first transaction queue](amendments/project-workflow-rules.md#project-specific-directions) | approved: LFC-Dot (edit) on 2026-12-27T11:40:34-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [CASE-MSC-011 — Completion Over Activity](cases/msc.md#case-msc-011--completion-over-activity) | approved: LFC-Dot (addition) on 2026-12-27T11:40:34-06:00; ratifying authority: ThorTheDefender |
 
 The original document remains the archival source. Historical operational details are summarized in this public edition; no earlier acceptance is silently broadened.

@@ -35,6 +35,15 @@ Owner directions recorded as of December 27, 2026. These supplement the baseline
   **Ratifying authority:** ThorTheDefender.
 
   **Associated revision:** MSC conditional CI workflow record edit; baseline `73e73ef3fc21dbf18aa5624b329df30c8104e784`. Git history identifies the accepted edit.
+
+  **Completion-first workflow edit:** PR51 shall use the completion-first queue, beginning with eligible originally implemented/validation-pending transactions. Complete and individually validate each original ID; publish traceable commits and distinguish local engineering closure from formal verification. The 100/500 distinct local closure CI gate, existing one-run limits, deployment hold and later-PR dependency order remain unchanged.
+
+  approved: LFC-Dot (edit) on 2026-12-27T11:40:34-06:00
+  
+  **Ratifying authority:** ThorTheDefender.
+  
+  **Associated revision:** MSC completion-first workflow record edit; baseline `19240db347a85bcdb5e7f245a8e8213568c1854a`. Git history identifies the accepted edit.
+
 - RMM, Kingdom-Plugin, and Project-Evolution: work on the individually designated working branch, not the owner's original branch or main, absent further explicit direction.
 - Kingdom-Plugin and Project-Evolution: research, planning, and draft design are distinct review stages; implementation follows accepted design.
 - Future moonshots require individually selected scopes and repositories when the owner chooses to proceed.

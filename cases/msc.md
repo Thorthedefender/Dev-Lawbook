@@ -197,3 +197,21 @@ approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00
 **Rule reinforced:** Articles VII and XI; CASE-MSC-005.
 
 Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-011 — Completion Over Activity
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T11:40:34-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-011; baseline `19240db347a85bcdb5e7f245a8e8213568c1854a`. Git history identifies the accepted addition.
+
+**Facts:** Repeated partial repairs and documentation activity did not yield proportionate completed transactions. The owner directed focus toward eligible existing implementations and actual functional validation.
+
+**Holding:** Progress is measured in substantiated original deliverables completed at their defined acceptance level, not volume of effort. Preserve useful partial repairs without counting them as closures. Apply dependency and blocker rules; never manufacture completion to meet a quota.
+
+**Rule reinforced:** Articles II, IV, VII and XI; AMEND-2026-12-27-001.
+
+Detailed evidence remains in the authorized project record.
