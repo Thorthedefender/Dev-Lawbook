@@ -105,3 +105,59 @@ approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00
 **Rule reinforced:** Articles V and VII.
 
 Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-006 — Scope Before Replay Receipt
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-006; baseline `73e73ef3fc21dbf18aa5624b329df30c8104e784`. Git history identifies the accepted addition.
+
+**Facts:** A synthetic replay witness returned a duplicate record without checking its scope. Four of six isolated checks failed before repair; twenty selected local checks passed afterward. Actual upstream scope and live acceptance remain pending.
+
+**Holding:** A matching replay or idempotency identifier alone is not evidence that a receipt belongs to the current authorized scope. Hold conflicting scope without disclosing the other receipt or silently creating a duplicate. Preserve valid same-scope replays; independently test both positive and negative cases.
+
+**Rule reinforced:** Article V §5.3, Article IX §§9.1, 9.3, 9.5, and CASE-MSC-001.
+
+Detailed evidence remains in the authorized project record.
+
+
+## CASE-MSC-007 — Static Diagnostic Errors, Not Raw Arguments
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-007; baseline `73e73ef3fc21dbf18aa5624b329df30c8104e784`. Git history identifies the accepted addition.
+
+**Facts:** Four manual diagnostic entrypoints exposed synthetic private input and invocation details in parse errors or help. Seven independent methods failed before repair; 62 selected local checks passed afterward. Wider runtime surfaces remain pending.
+
+**Holding:** Treat command-line arguments, invalid tokens, invocation paths and exception text as potentially private. Use stable reason codes and static usage, not raw supplied inputs. Preserve useful help and nonzero failure status. Test synthetic marker absence in stdout and stderr and reject invalid input before resource reads. This does not establish shell-history or OS argument confidentiality.
+
+**Rule reinforced:** Article IX §9.5.
+
+Detailed evidence remains in the authorized project record.
+
+
+## CASE-MSC-008 — Read-Only Inspection Must Not Recreate State
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-008; baseline `73e73ef3fc21dbf18aa5624b329df30c8104e784`. Git history identifies the accepted addition.
+
+**Facts:** A disposable audit fixture recreated a missing store and changed its journal policy through a writable connection. Six new methods failed before repair; 52 selected local checks passed afterward. Broader views, actual permissions and live acceptance remain pending.
+
+**Holding:** A declared read-only inspection must not initialize a missing database or change persistent journal policy. Use read-only access; report missing or unavailable data as unknown or held rather than an empty replacement. Verify write denial, preserve state and journal policy, and distinguish sidecar mechanics from mutation.
+
+**Rule reinforced:** Article V §§5.3, 5.6 and Article VII.
+
+Detailed evidence remains in the authorized project record.

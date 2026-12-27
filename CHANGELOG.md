@@ -20,5 +20,9 @@
 | 2026-12-26 | [CASE-MSC-004 — Completed Interaction Before Persistence](cases/msc.md) | approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-26 | [CASE-MSC-005 — Enabled Constraint Is Not Verified Integrity](cases/msc.md) | approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-26 | [MSC workflow rule — PR51 carryover and single-transaction discipline](amendments/project-workflow-rules.md#project-specific-directions) | approved: LFC-Dot (edit) on 2026-12-26T19:42:06-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [CASE-MSC-006 — Scope Before Replay Receipt](cases/msc.md#case-msc-006--scope-before-replay-receipt) | approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [MSC workflow record — conditional PR51 CI threshold](amendments/project-workflow-rules.md#project-specific-directions) | approved: LFC-Dot (edit) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [CASE-MSC-007 — Static Diagnostic Errors, Not Raw Arguments](cases/msc.md#case-msc-007--static-diagnostic-errors-not-raw-arguments) | approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-27 | [CASE-MSC-008 — Read-Only Inspection Must Not Recreate State](cases/msc.md#case-msc-008--read-only-inspection-must-not-recreate-state) | approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00; ratifying authority: ThorTheDefender |
 
 The original document remains the archival source. Historical operational details are summarized in this public edition; no earlier acceptance is silently broadened.

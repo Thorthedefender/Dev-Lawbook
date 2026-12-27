@@ -1,6 +1,6 @@
 # Current project workflow rules
 
-Owner directions recorded as of December 26, 2026. These supplement the baseline within their stated scope, rather than rewriting historical workflows.
+Owner directions recorded as of December 27, 2026. These supplement the baseline within their stated scope, rather than rewriting historical workflows.
 
 ## Priority 0 — lawbook maintenance
 
@@ -20,13 +20,21 @@ Owner directions recorded as of December 26, 2026. These supplement the baseline
 ## Project-specific directions
 
 - LFC: If LFC can own a capability, it owns it; adapt a vetted existing component when the necessary equivalent has not yet been built, until an appropriate owned replacement exists. Routine engineering is authorized within the applicable reviewed build-plan scope, but product acceptance and separate release gates remain the owner's.
-- MSC: PR37 has been merged; carryover deliverables belong in its existing draft PR51. Complete one original numbered transaction at a time through implementation, targeted validation and an individually traceable commit/closure. If genuinely blocked, document the evidence and prerequisite, leave it pending and continue the next independent eligible transaction. Distinguish local engineering closure from formal acceptance. PR38–42 remain gated and in dependency order; do not open unnecessary PRs. The owner's current temporary CI hold permits commits/pushes only where workflow triggers are verified held; CI and deployment remain paused until owner direction.
+- MSC: PR37 has been merged; carryover deliverables belong in its existing draft PR51. Complete one original numbered transaction at a time through implementation, targeted validation and an individually traceable commit/closure. If genuinely blocked, document the evidence and prerequisite, leave it pending and continue the next independent eligible transaction. Distinguish local engineering closure from formal acceptance. PR38–42 remain gated and in dependency order; do not open unnecessary PRs. The owner's temporary CI hold permits commits/pushes only where workflow triggers are verified held. Deployment remains held.
 
   approved: LFC-Dot (edit) on 2026-12-26T19:42:06-06:00
 
   **Ratifying authority:** ThorTheDefender.
 
   **Associated revision:** MSC project workflow rule edit; baseline `7d528b2acd9d2379494d7a9c80aaf6695bfdc1c0`. Git history identifies the accepted edit.
+
+  **Conditional CI edit:** Thor's December 27 direction authorizes one PR51 validation CI cycle only once 100 of the original 500 distinct local engineering closures are verified on the published head. Partial and validation-pending work does not count. No workflow modification, merge or deployment is authorized. Below the threshold and after this single cycle, the CI hold remains; further runs require separate approval. This is a record of the owner's conditional direction, not additional execution authority.
+
+  approved: LFC-Dot (edit) on 2026-12-27T09:35:20-06:00
+
+  **Ratifying authority:** ThorTheDefender.
+
+  **Associated revision:** MSC conditional CI workflow record edit; baseline `73e73ef3fc21dbf18aa5624b329df30c8104e784`. Git history identifies the accepted edit.
 - RMM, Kingdom-Plugin, and Project-Evolution: work on the individually designated working branch, not the owner's original branch or main, absent further explicit direction.
 - Kingdom-Plugin and Project-Evolution: research, planning, and draft design are distinct review stages; implementation follows accepted design.
 - Future moonshots require individually selected scopes and repositories when the owner chooses to proceed.
