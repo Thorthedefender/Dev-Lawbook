@@ -51,3 +51,57 @@ approved: LFC-Dot (addition) on 2026-12-25T22:48:07-06:00
 **Evidence:** synthetic display fixtures, not actual financial records or live acceptance.
 
 See [Article V](../articles/05-data-law.md), [Article VII](../articles/07-testing-and-verification-law.md), and [AMEND-2026-12-25-004](../amendments/2026-12-25-continued-work-bundled-review.md). Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-003 — Delayed CI Evidence
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-003; baseline `7d528b2acd9d2379494d7a9c80aaf6695bfdc1c0`. Git history identifies the accepted addition.
+
+**Facts:** An approved PR update initially showed no workflow runs; a later check found two automatic runs, one successful and one failed.
+
+**Holding:** Evaluate workflow triggers against the actual source/target branches, cumulative changes and workflow configuration. An initially empty run list is not proof that no run will occur; recheck observed events, obtain approval for possible workflow triggers, and preserve failed evidence without an unauthorized rerun.
+
+**Rule reinforced:** Existing CI approval direction and Article VII.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-004 — Completed Interaction Before Persistence
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-004; baseline `7d528b2acd9d2379494d7a9c80aaf6695bfdc1c0`. Git history identifies the accepted addition.
+
+**Facts:** A local visualizer persisted incomplete gestures and accepted unrelated pointer input; ten fixture failures were reproduced and 18 checks passed after repair.
+
+**Holding:** Separate temporary interaction state from a completed intentional action. Persist only completed changes, reject unrelated input and restore the preceding local preference on interruption. Synthetic input tests do not establish actual device/browser acceptance.
+
+**Rule reinforced:** Articles V and VII.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-005 — Enabled Constraint Is Not Verified Integrity
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-005; baseline `7d528b2acd9d2379494d7a9c80aaf6695bfdc1c0`. Git history identifies the accepted addition.
+
+**Facts:** Synthetic database review falsely accepted orphaned records; a narrower integrity check also missed a known constraint violation on the tested read-only connection. Separate invariant checks and actual pending migration admission corrected these defects; incompatible sources were held before writes.
+
+**Holding:** A configured enforcement flag or passing narrower diagnostic does not prove integrity. Verify the required invariants separately, check prerequisites before mutation, hold combined success on failure, and preserve source records. Distinguish local fixture observations from broader live acceptance.
+
+**Rule reinforced:** Articles V and VII.
+
+Detailed evidence remains in the authorized project record.
