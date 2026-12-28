@@ -15,7 +15,6 @@
 | 2026-12-25 | [Article XIV §14.8 — Bundle lawbook proposals](amendments/2026-12-25-continued-work-bundled-review.md) | approved: LFC-Dot (addition) on 2026-12-25T22:48:07-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-25 | [CASE-MSC-002 — Exact Values Before Financial Display](cases/msc.md#case-msc-002--exact-values-before-financial-display) | approved: LFC-Dot (addition) on 2026-12-25T22:48:07-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-26 | [CASE-MSC-001 — Follow-up evidence](cases/msc.md#case-msc-001--current-scope-before-display) | approved: LFC-Dot (edit) on 2026-12-26T08:16:16-06:00; ratifying authority: ThorTheDefender |
-
 | 2026-12-26 | [CASE-MSC-003 — Delayed CI Evidence](cases/msc.md) | approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-26 | [CASE-MSC-004 — Completed Interaction Before Persistence](cases/msc.md) | approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00; ratifying authority: ThorTheDefender |
 | 2026-12-26 | [CASE-MSC-005 — Enabled Constraint Is Not Verified Integrity](cases/msc.md) | approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00; ratifying authority: ThorTheDefender |
