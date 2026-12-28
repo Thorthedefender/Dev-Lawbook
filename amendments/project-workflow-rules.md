@@ -44,6 +44,14 @@ Owner directions recorded as of December 27, 2026. These supplement the baseline
   
   **Associated revision:** MSC completion-first workflow record edit; baseline `19240db347a85bcdb5e7f245a8e8213568c1854a`. Git history identifies the accepted edit.
 
+  **Specific one-shot hosted validation record edit:** Thor separately authorized two reviewed PR51-only hosted validation exceptions before the conditional milestone. The earlier isolated run passed 205 checks; the later run passed 217 isolated fixture checks and four PowerShell syntax-only checks, with no target scripts executed. Both authorizations are specific to their exact reviewed revision and one run; each is spent on execution. A historical rerun cannot validate a later revision. Any later workflow definition or run remains subject to applicable separate owner approval. The existing conditional 100/500 authorization and deployment hold remain unchanged; no merge, live-host or formal acceptance is established by these results.
+
+  approved: LFC-Dot (edit) on 2026-12-27T18:47:56-06:00
+  
+  **Ratifying authority:** ThorTheDefender.
+  
+  **Associated revision:** MSC specific one-shot hosted validation record; baseline `629fdab087904fdec9e517ad3320cfd5f6603746`. Git history identifies the accepted edit.
+
 - RMM, Kingdom-Plugin, and Project-Evolution: work on the individually designated working branch, not the owner's original branch or main, absent further explicit direction.
 - Kingdom-Plugin and Project-Evolution: research, planning, and draft design are distinct review stages; implementation follows accepted design.
 - Future moonshots require individually selected scopes and repositories when the owner chooses to proceed.

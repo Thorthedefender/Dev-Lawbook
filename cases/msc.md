@@ -180,6 +180,20 @@ approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00
 
 Detailed evidence remains in the authorized project record.
 
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+**Status:** Accepted evidence edit; original holding retained.
+
+approved: LFC-Dot (edit) on 2026-12-27T18:47:56-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-009 follow-up evidence; baseline `629fdab087904fdec9e517ad3320cfd5f6603746`. Git history identifies the accepted edit.
+
+A second disposable configuration activation and rollback path independently confirmed the postcondition principle. Observed selected and prior records, pointer, target, and action label must match the intended result within the atomic write; mismatches remain held and rolled back. Thirty-one local checks passed, with broader actual recovery and host acceptance pending.
+
+Detailed evidence remains in the authorized project record.
+
 ## CASE-MSC-010 — A Reviewed Pin Is Not Structural Evidence
 
 **Status:** Accepted precedent (addition); not a new governing rule.
@@ -198,6 +212,20 @@ approved: LFC-Dot (addition) on 2026-12-27T10:07:23-06:00
 
 Detailed evidence remains in the authorized project record.
 
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+**Status:** Accepted evidence edit; original holding retained.
+
+approved: LFC-Dot (edit) on 2026-12-27T18:47:56-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-010 follow-up evidence; baseline `629fdab087904fdec9e517ad3320cfd5f6603746`. Git history identifies the accepted edit.
+
+Separate read-only static reports corroborated the distinction between reviewed source and structural evidence. Missing, duplicate, contradictory, or nested lexical declarations and inconsistent prerequisites are held rather than treated as verified ownership or actual invocation. Aggregate gap counts remain distinct from a bounded displayed sample. Independently reviewed local checks passed; dynamic invocation and actual host acceptance remain pending.
+
+Detailed evidence remains in the authorized project record.
+
 ## CASE-MSC-011 — Completion Over Activity
 
 **Status:** Accepted precedent (addition); not a new governing rule.
@@ -213,5 +241,59 @@ approved: LFC-Dot (addition) on 2026-12-27T11:40:34-06:00
 **Holding:** Progress is measured in substantiated original deliverables completed at their defined acceptance level, not volume of effort. Preserve useful partial repairs without counting them as closures. Apply dependency and blocker rules; never manufacture completion to meet a quota.
 
 **Rule reinforced:** Articles II, IV, VII and XI; AMEND-2026-12-27-001.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-012 — Detached Evidence, Immutable Definitions
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T18:47:56-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-012; baseline `629fdab087904fdec9e517ad3320cfd5f6603746`. Git history identifies the accepted addition.
+
+**Facts:** Synthetic read-only catalog fixtures showed that returned metadata or index objects could alias authoritative definitions. Attempts to mutate detached evidence were independently checked after correction.
+
+**Holding:** Read-only projections must return detached data; immutable declarations must not expose mutable authoritative fields or replaceable indexes. Test that an attempted mutation cannot alter later independent reports or their source contract. Hold invalid shape rather than claim acceptance.
+
+**Rule reinforced:** Articles VII and XI.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-013 — Cached Lifecycle State Is Not Current Admission Evidence
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T18:47:56-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-013; baseline `629fdab087904fdec9e517ad3320cfd5f6603746`. Git history identifies the accepted addition.
+
+**Facts:** Disposable lifecycle fixtures showed that cached acceptance could persist after durable generation evidence was replaced, missing, conflicting or unavailable. The local read-only check now holds conflicting or unavailable evidence without recreating it.
+
+**Holding:** When admission depends on a durable current generation, never substitute cached acceptance for current evidence. Hold on missing or conflicting evidence, preserve durable records and distinguish local observation from actual process exclusion. No live worker or host acceptance is established.
+
+**Rule reinforced:** Articles V and VII.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-014 — Exact Parent Before Local Evidence Edits
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-27T18:47:56-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-014; baseline `629fdab087904fdec9e517ad3320cfd5f6603746`. Git history identifies the accepted addition.
+
+**Facts:** A resumed workspace contained an older cumulative evidence index and tests. A candidate losing newer evidence was caught before publication; exact parent content was restored and prior evidence preserved before the corrected scoped change was published.
+
+**Holding:** Before editing a resumed workspace, compare each affected existing file with its exact published parent. Reconcile cumulative evidence and the actual parent delta. Reject stale workspace candidates that silently drop prior work even if their tests pass.
+
+**Rule reinforced:** Articles VII and XI; CASE-MSC-010 and CASE-MSC-011.
 
 Detailed evidence remains in the authorized project record.
