@@ -39,6 +39,7 @@ This is an engineering rulebook, not a civil/legal document.
 
 - [RMM precedents](cases/rmm.md)
 - [MSC precedents](cases/msc.md)
+- [LFC precedents](cases/lfc.md)
 - [Infrastructure precedents](cases/infrastructure.md)
 - [Lawbook precedent](cases/lawbook.md)
 

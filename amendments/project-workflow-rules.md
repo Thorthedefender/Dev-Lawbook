@@ -1,6 +1,6 @@
 # Current project workflow rules
 
-Owner directions recorded as of December 27, 2026. These supplement the baseline within their stated scope, rather than rewriting historical workflows.
+Owner directions recorded as of December 28, 2026. These supplement the baseline within their stated scope, rather than rewriting historical workflows.
 
 ## Priority 0 — lawbook maintenance
 
@@ -51,6 +51,14 @@ Owner directions recorded as of December 27, 2026. These supplement the baseline
   **Ratifying authority:** ThorTheDefender.
   
   **Associated revision:** MSC specific one-shot hosted validation record; baseline `629fdab087904fdec9e517ad3320cfd5f6603746`. Git history identifies the accepted edit.
+
+  **PR51 merge and PR38 continuation record edit (supersedes the earlier PR51-specific operational direction):** Thor authorized the outstanding-deliverable record, PR51 merge into main, and separately approved main validation and deployment attempt. PR51's 415 unfinished original items carry into PR38 together with 16 new objectives, for 431 tracked items. Continue one original transaction at a time, distinguish local engineering closure from integration and formal acceptance, and preserve the exact remaining gates. Owner-approved hosted validation of the published PR38 batch succeeded; this is not PR38 deployment or formal owner acceptance. Thor explicitly paused MSC after that CI result on December 28. Leave MSC development paused until further owner direction. Prior PR51 threshold and specific one-shot CI authorizations are historical and spent or superseded; later workflows, publication and deployment remain subject to their applicable separate approvals. This record does not authorize a new run, merge, deployment or resume.
+
+  approved: LFC-Dot (edit) on 2026-12-28T19:21:46-06:00
+
+  **Ratifying authority:** ThorTheDefender.
+
+  **Associated revision:** MSC PR51 merge, PR38 carryover and pause record edit; baseline `c47f705e452e15a0c98f3fa591f3f903dc36b4b0`. Git history identifies the accepted edit.
 
 - RMM, Kingdom-Plugin, and Project-Evolution: work on the individually designated working branch, not the owner's original branch or main, absent further explicit direction.
 - Kingdom-Plugin and Project-Evolution: research, planning, and draft design are distinct review stages; implementation follows accepted design.

@@ -70,6 +70,21 @@ approved: LFC-Dot (addition) on 2026-12-26T19:42:06-06:00
 
 Detailed evidence remains in the authorized project record.
 
+
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+**Status:** Accepted evidence edit; original holding retained.
+
+approved: LFC-Dot (edit) on 2026-12-28T19:21:46-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-003 follow-up evidence; baseline `c47f705e452e15a0c98f3fa591f3f903dc36b4b0`. Git history identifies the accepted edit.
+
+An enabled workflow and a completed run with skipped jobs did not establish successful validation or deployment. Subsequent successful hosted validation and advancement of an approved revision were independently observed; physical installation and host acceptance remained distinct. Record enabled configuration, run initiation, conclusion and actual job results, approved revision, installed revision, and operational acceptance separately. No authorization to run further workflows follows from a prior result.
+
+Detailed evidence remains in the authorized project record.
+
 ## CASE-MSC-004 — Completed Interaction Before Persistence
 
 **Status:** Accepted precedent (addition); not a new governing rule.
@@ -143,6 +158,21 @@ approved: LFC-Dot (addition) on 2026-12-27T09:35:20-06:00
 
 Detailed evidence remains in the authorized project record.
 
+
+
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+**Status:** Accepted evidence edit; original holding retained.
+
+approved: LFC-Dot (edit) on 2026-12-28T19:21:46-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-007 follow-up evidence; baseline `c47f705e452e15a0c98f3fa591f3f903dc36b4b0`. Git history identifies the accepted edit.
+
+Synthetic presentation checks found raw transport errors, stale inactive labels and identifiers, malformed records, and misleading review controls. The repairs used bounded, redacted presentation and held malformed, missing, inactive or inconsistent records rather than presenting them as valid. This corroborates defensive data minimization; a displayed scope or successful fixture does not establish authoritative permission or live acceptance.
+
+Detailed evidence remains in the authorized project record.
 
 ## CASE-MSC-008 — Read-Only Inspection Must Not Recreate State
 
@@ -226,6 +256,21 @@ Separate read-only static reports corroborated the distinction between reviewed 
 
 Detailed evidence remains in the authorized project record.
 
+
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+**Status:** Accepted evidence edit; original holding retained.
+
+approved: LFC-Dot (edit) on 2026-12-28T19:21:46-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-010 follow-up evidence; baseline `c47f705e452e15a0c98f3fa591f3f903dc36b4b0`. Git history identifies the accepted edit.
+
+A workflow edit passed text-level checks but introduced a YAML syntax error; its provider-recognized name disappeared. Full syntax parsing, semantic delta comparison with the reviewed parent, and observation of the restored provider-recognized workflow identity corroborated the repair. Exact source inventory, structural checks and isolated parser results remain distinct from actual execution and runtime acceptance. Compare constituent evidence as well as totals, and keep unavailable or contradictory evidence explicitly held.
+
+Detailed evidence remains in the authorized project record.
+
 ## CASE-MSC-011 — Completion Over Activity
 
 **Status:** Accepted precedent (addition); not a new governing rule.
@@ -295,5 +340,41 @@ approved: LFC-Dot (addition) on 2026-12-27T18:47:56-06:00
 **Holding:** Before editing a resumed workspace, compare each affected existing file with its exact published parent. Reconcile cumulative evidence and the actual parent delta. Reject stale workspace candidates that silently drop prior work even if their tests pass.
 
 **Rule reinforced:** Articles VII and XI; CASE-MSC-010 and CASE-MSC-011.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-015 — Dependency Identity Is Not Build Provenance
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-28T19:21:46-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-015; baseline `c47f705e452e15a0c98f3fa591f3f903dc36b4b0`. Git history identifies the accepted addition.
+
+**Facts:** A reviewed dependency lock was compatible with one interpreter but an actual hosted consumer selected another interpreter's artifact, causing hash-checked installation to fail before tests. Independently reviewed consumer-specific artifacts and an isolated offline resolution established compatible identity; later approved hosted validation passed. These observations did not by themselves establish publisher or build provenance, or operational acceptance.
+
+**Holding:** Validate reviewed artifact identity, compatibility, and dependencies for every actual consumer platform and interpreter before promotion. Preserve hash verification; distinguish declarations, registry and artifact identities, isolated resolution, build provenance and operational acceptance. Treat known advisories as separately reviewed remediation.
+
+**Rule reinforced:** Articles VII, IX and XI; CASE-MSC-010.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-MSC-016 — Uncertain Finalization Is Not Permission to Retry
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-28T19:21:46-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-016; baseline `c47f705e452e15a0c98f3fa591f3f903dc36b4b0`. Git history identifies the accepted addition.
+
+**Facts:** Disposable finalization fixtures reproduced an interruption after a downstream sample could have been accepted but before a completion receipt was recorded. The repaired local review held uncertain state and retained staged bytes and metadata across reopening; normal completed fixture receipts remained distinguishable.
+
+**Holding:** When a downstream effect may have committed without a verified completion receipt, do not repeat it or discard the source merely because finalization is uncertain. Hold the affected operation, preserve evidence, and reconcile against independently verified receipts before a separately authorized continuation. Local fixture evidence is not actual downstream or recovery acceptance.
+
+**Rule reinforced:** Articles V, VII and IX; CASE-MSC-009.
 
 Detailed evidence remains in the authorized project record.
