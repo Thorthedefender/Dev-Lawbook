@@ -44,3 +44,6 @@
 | 2026-12-28 | [CASE-LFC-001 — Matching Signed Release Can Still Be Expired](cases/lfc.md#case-lfc-001--matching-signed-release-can-still-be-expired) | approved: LFC-Dot (addition) on 2026-12-28T19:21:46-06:00; ratifying authority: ThorTheDefender |
 
 The original document remains the archival source. Historical operational details are summarized in this public edition; no earlier acceptance is silently broadened.
+| 2026-12-29 | [CASE-LFC-001 — Follow-up evidence](cases/lfc.md#case-lfc-001--matching-signed-release-can-still-be-expired) | approved: LFC-Dot (edit) on 2026-12-29T18:48:27-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-29 | [CASE-LFC-002 — Portable Test Coverage Is Not Native Build Coverage](cases/lfc.md#case-lfc-002--portable-test-coverage-is-not-native-build-coverage) | approved: LFC-Dot (addition) on 2026-12-29T18:48:27-06:00; ratifying authority: ThorTheDefender |
+| 2026-12-29 | [CASE-LFC-003 — A Version Label Is Not Artifact Identity](cases/lfc.md#case-lfc-003--a-version-label-is-not-artifact-identity) | approved: LFC-Dot (addition) on 2026-12-29T18:48:27-06:00; ratifying authority: ThorTheDefender |
