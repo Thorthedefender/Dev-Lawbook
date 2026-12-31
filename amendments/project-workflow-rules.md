@@ -1,6 +1,6 @@
 # Current project workflow rules
 
-Owner directions recorded as of December 28, 2026. These supplement the baseline within their stated scope, rather than rewriting historical workflows.
+Owner directions recorded as of December 30, 2026. These supplement the baseline within their stated scope, rather than rewriting historical workflows.
 
 ## Priority 0 — lawbook maintenance
 
@@ -12,6 +12,7 @@ Owner directions recorded as of December 28, 2026. These supplement the baseline
 
 - Obtain explicit owner approval before running, rerunning, dispatching, or knowingly triggering GitHub Actions. Prefer local validation where practical.
 - Preserve evidence and rollback paths; separate implementation, validation, acceptance, release, and deployment.
+- [AMEND-2026-12-30-001](2026-12-30-remote-commit-preservation.md): commit validated transactions and publish promptly to approved remote working branches; verify remote heads and content, record any publication blocker and preserve recoverable evidence. All existing workflow, branch and release gates remain in force.
 - Obtain separate authorization for production deployment, destructive actions, financial commitments, and live payments.
 - Do not claim a commit, test, release, or deployment that has not been verified. Distinguish local results from remote evidence and actual device acceptance.
 - Record actual owner approval for lawbook additions/edits using the [signed approval method](2026-12-25-signed-approval-method.md).

@@ -65,3 +65,23 @@ approved: LFC-Dot (addition) on 2026-12-29T18:48:27-06:00
 **Rule reinforced:** Articles II, VII, VIII and XVII.
 
 Detailed evidence remains in the authorized project record.
+
+## CASE-LFC-006 — Local Commit Is Not Remote Preservation
+
+**Status:** Accepted precedent (addition); governing amendment recorded separately.
+
+approved: LFC-Dot (addition) on 2026-12-30T21:51:03-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-LFC-006; baseline `3b829bdb993ac083fb4be6d78d2f34e8cf81f7af`. Git history identifies the accepted addition.
+
+**Facts:** Five tested LFC commits existed locally but were absent from GitHub. The owner identified the risk of device failure, duplicated work and overlooked changes. Publication was completed and all five remote file trees were verified against the local evidence.
+
+**Holding:** Local completion is not durable remote publication. Verify the approved remote branch head and content, preserve pending work and record publication blockers. Publication does not constitute release or override required CI approval.
+
+**Rule created:** [Article III §3.8 — Remote Commit Preservation](../amendments/2026-12-30-remote-commit-preservation.md).
+
+**Rules reinforced:** Articles II, III, VII, VIII, IX and XI.
+
+Detailed evidence remains in the authorized project record.
