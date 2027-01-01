@@ -66,6 +66,42 @@ approved: LFC-Dot (addition) on 2026-12-29T18:48:27-06:00
 
 Detailed evidence remains in the authorized project record.
 
+## CASE-LFC-004 — Local Validation Is Not Hosted Admission
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-31T23:17:50-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-LFC-004; baseline `9a359e7d63331a5a1953003e31980dbf0a0f89e0`. Git history identifies the accepted addition.
+
+**Facts:** An exact signed TEST cohort passed local synthetic connected-runtime and supervisor checks; protected hosted-equivalent transport was unavailable. Independent public readbacks corroborated signed bytes, not hosted admission. Separately approved hosted CI then passed the exact manifest.
+
+**Holding:** Distinguish local validation, protected delivery, actual hosted CI, signed approval and physical acceptance; never substitute one for another. Verify actual successful attempt and exact manifest job output before signing CI evidence.
+
+**Rule reinforced:** Articles VI–IX.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-LFC-005 — Reserved Roots and Detached Scratch Must Agree
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-31T23:17:50-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-LFC-005; baseline `9a359e7d63331a5a1953003e31980dbf0a0f89e0`. Git history identifies the accepted addition.
+
+**Facts:** Initial Tower bootstrap failed closed because detached verification scratch was placed beneath the reserved persistent root. The failed state was preserved; redirecting only that scratch to private temporary storage passed integrated routing and recovery fixtures. After separate review the corrected image bootstrapped and the committed TEST generation matched the signed manifest.
+
+**Holding:** Test actual source/guard/scratch interactions, preserve failures and review corrected artifacts without loosening source guards. No live health or production acceptance implied.
+
+**Rule reinforced:** Articles VI–IX.
+
+Detailed evidence remains in the authorized project record.
+
 ## CASE-LFC-006 — Local Commit Is Not Remote Preservation
 
 **Status:** Accepted precedent (addition); governing amendment recorded separately.
@@ -83,5 +119,23 @@ approved: LFC-Dot (addition) on 2026-12-30T21:51:03-06:00
 **Rule created:** [Article III §3.8 — Remote Commit Preservation](../amendments/2026-12-30-remote-commit-preservation.md).
 
 **Rules reinforced:** Articles II, III, VII, VIII, IX and XI.
+
+Detailed evidence remains in the authorized project record.
+
+## CASE-LFC-007 — Coherent State Observations
+
+**Status:** Accepted precedent (addition); not a new governing rule.
+
+approved: LFC-Dot (addition) on 2026-12-31T23:17:50-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-LFC-007; baseline `9a359e7d63331a5a1953003e31980dbf0a0f89e0`. Git history identifies the accepted addition.
+
+**Facts:** Synthetic receipt, catalog, schedule and summary tests reproduced contradictory state/amounts, mixed publication revisions and stale time cutoffs. Owning reads now use coherent snapshots or a shared verified observation cutoff; conflicting or incomplete observations are explicitly withheld or labelled.
+
+**Holding:** Related data and labels that must agree should derive from one coherent owning observation. If coherence cannot be established, distinguish incomplete from current/complete. Test transition interleavings and refresh, not only steady state.
+
+**Rule reinforced:** Articles V, VII and IX.
 
 Detailed evidence remains in the authorized project record.

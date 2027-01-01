@@ -85,6 +85,20 @@ An enabled workflow and a completed run with skipped jobs did not establish succ
 
 Detailed evidence remains in the authorized project record.
 
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+**Status:** Accepted evidence edit; original holding retained.
+
+approved: LFC-Dot (edit) on 2026-12-31T23:17:50-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-MSC-003 follow-up evidence; baseline `9a359e7d63331a5a1953003e31980dbf0a0f89e0`. Git history identifies the accepted edit.
+
+A manual workflow was queued for 176 minutes, cancelled without job steps, and a separately approved retry on the exact candidate passed its actual job in 145 seconds. GitHub confirmed a hosted-runner assignment backlog. A queue delay or cancellation is not a code result. Record queue time, execution, exact candidate, attempt and outcome separately; do not modify code solely because runners are unavailable or retry without approval.
+
+Detailed evidence remains in the authorized project record.
+
 ## CASE-MSC-004 — Completed Interaction Before Persistence
 
 **Status:** Accepted precedent (addition); not a new governing rule.
