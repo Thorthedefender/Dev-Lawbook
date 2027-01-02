@@ -66,6 +66,18 @@ approved: LFC-Dot (addition) on 2026-12-29T18:48:27-06:00
 
 Detailed evidence remains in the authorized project record.
 
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+approved: LFC-Dot (edit) on 2027-01-01T19:44:17-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-LFC-003 follow-up; baseline `22a7f337a13ef13c6285e00dc91125a50af87c2e`. Git history identifies the accepted edit.
+
+**Follow-up evidence:** Foundation dev.66 reproduced byte-for-byte but its embedded consumer compatibility registry still identified dev.65. The original unsigned pair was preserved and withheld; corrected dev.67 independently verified matching internal and external identity. Reproducibility alone does not establish metadata consistency or promotion eligibility.
+
+Detailed evidence remains in the authorized project record.
+
 ## CASE-LFC-004 — Local Validation Is Not Hosted Admission
 
 **Status:** Accepted precedent (addition); not a new governing rule.
@@ -137,5 +149,17 @@ approved: LFC-Dot (addition) on 2026-12-31T23:17:50-06:00
 **Holding:** Related data and labels that must agree should derive from one coherent owning observation. If coherence cannot be established, distinguish incomplete from current/complete. Test transition interleavings and refresh, not only steady state.
 
 **Rule reinforced:** Articles V, VII and IX.
+
+Detailed evidence remains in the authorized project record.
+
+### Follow-up evidence (edit/additional evidence; no new rule)
+
+approved: LFC-Dot (edit) on 2027-01-01T19:44:17-06:00
+
+**Ratifying authority:** ThorTheDefender.
+
+**Associated revision:** CASE-LFC-007 follow-up; baseline `22a7f337a13ef13c6285e00dc91125a50af87c2e`. Git history identifies the accepted edit.
+
+**Follow-up evidence:** Historical signed Tower sequence 1 tests reproduced generation status silently ignoring unrelated review evidence and accepting an inconsistent update journal. Both read-only views now reject inconsistent evidence while retaining valid rollback status. A valid manifest alone cannot establish coherent journal state or live health.
 
 Detailed evidence remains in the authorized project record.
